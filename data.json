@@ -1,0 +1,91 @@
+{
+  "id": "node_01",
+  "name": "node1r",
+  "trans": {
+    "pos": { "x": 100.0, "y": 200.0 },
+    "vel": { "x": 0.0, "y": -10.0 },
+    "angvel": 180.0,
+    "isanc": false,
+    "keyf": [
+      {
+        "target": { "x": 500.0, "y": 200.0 },
+        "duration": 3.0,
+        "category": "sine",
+        "curve": "easeInOut"
+      }
+    ],
+    "rot": 45.0,
+    "sca": { "x": 1.0, "y": 1.0 }
+  },
+  "phys": {
+    "mass": 5.0,
+    "fric": 0.8,
+    "boun": 0.9,
+    "air_res": 0.4,
+    "squis": 0.5,
+    "grav_ovri": { "x": 0.0, "y": 9.8 },
+    "iner_tens": [
+      [10.0, 0.0],
+      [0.0, 5.0]
+    ],
+    "app_for": [
+      { "type": "impulse", "vector": { "x": 10.0, "y": -50.0 } },
+      { "type": "continuous", "vector": { "x": 0.0, "y": -20.0 } }
+    ],
+    "tor": 15.0,
+    "att": [
+      { "target_id": "planet_1", "strength": 50.0 }
+    ]
+  },
+  "connect": {
+    "springs": [
+      { "target_id": "node_2", "stiffness": 10.0, "damping": 0.2 }
+    ],
+    "ropes": [
+      { "target_id": "node_2", "length": 150.0 }
+    ]
+  },
+  "theflu": {
+    "temp_c": 100.0,
+    "flu_dens": 1000.0,
+    "sub_vol": 0.05
+  },
+  "elecmag": {
+    "charg": 2.5,
+    "volt": 12.0,
+    "resis": 10.0,
+    "magfie": { "x": 0.0, "y": 0.5 }
+  },
+  "opttime": {
+    "tisc": 0.5,
+    "lig": {
+      "ena": true,
+      "rad": 200.0,
+      "col": "#FFD700",
+      "int": 1.0
+    }
+  },
+  "solver": {
+    "integr": "VelocityVerlet",
+    "adapt_toler": 1e-6,
+    "lag_expres": "0.5*m*(vx^2 + vy^2) - m*g*y",
+    "fie_sim": {
+      "schro": { "v_express": "0.5*k*x^2", "dt": 0.001 },
+      "max": { "dx": 0.01, "dt": 0.0001 }
+    }
+  },
+  "event": {
+    "on_impact": "play_sound",
+    "custom": {
+      "magnet_power": { "value": 50, "active": true }
+    },
+    "creatory": [
+      {
+        "name": "q",
+        "value": 1225,
+        "type": "integer",
+        "expression": "x == y"
+      }
+    ]
+  }
+}
