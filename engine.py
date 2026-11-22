@@ -3,7 +3,7 @@ import math
 import sys
 import os
 
-pi = 3.14159265358979
+
 
 def resource_path(relative_path):
     try:
@@ -216,7 +216,7 @@ class PhysicsEngine:
                         ny = dy / dist
                         overlap = min_dist - dist
 
-                        # Positional correction layer to prevent sinking
+                        # hm
                         total_mass = a.mass + b.mass
                         if not a.is_anchored and not b.is_anchored:
                             a.pos["x"] -= nx * overlap * (b.mass / total_mass)
