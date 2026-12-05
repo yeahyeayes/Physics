@@ -5,8 +5,9 @@
 a silly little 2D physics simulator , made for fooling around! :DD
 
 # Programming languages :
-Python , 
-technically Javascript (because of json files)
+Python
+C++
+C#
 
 # Works on (AS OF RIGHT NOW) :
 Binbows (windows)
