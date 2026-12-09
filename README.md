@@ -2,7 +2,10 @@
 
 -------------------------------------------------------------------------------
 
-a silly little 2D physics simulator , made for fooling around! :DD
+Physics simulationer (or PhysicsSIm for short) is a physics playground made because i wanted to improve my coding skills! (and fool around)
+it started out rough because i was using python for everything but now that im becoming better ive moved onto C# and C++ :)
+id recommend you using this with PLUGINS! , a feature that lets you install community made mods/plugins , its like geode or how minecraft java loads mods!
+:P
 
 # Programming languages
 - ~~Python~~ (used for older engine)
